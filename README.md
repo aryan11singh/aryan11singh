@@ -69,7 +69,7 @@
 **Built a high-throughput C++17 Deep Packet Inspection engine** parsing raw PCAP streams and reconstructing TCP/UDP flows via 5-tuple tracking. Implemented Layer-7 protocol identification extracting **TLS Client Hello SNI** and HTTP Host headers for traffic classification, powered by multithreaded hash-based packet load balancing and an atomic fast-path cache.
 
 #### [UPI-Mesh](https://github.com/aryan11singh/UPI-Mesh)
-**Developed an offline-first Python payment backend** with SQLite and containerized deployment. Engineered a Zero-Trust authorization pipeline with server-side PIN hash validation and hybrid RSA-2048/AES-256-GCM encryption for payments settled over a simulated Bluetooth mesh.
+**Developed an offline-first Python payment backend** with SQLite and containerized deployment. Engineered a Zero-Trust authorization pipeline with server-side PIN hash validation and hybrid RSA-2048/AES-256-GCM encryption for payments settled over a simulated Bluetooth mesh. [**Live Demo**](https://upi-mesh-xftp.onrender.com)
 
 ---
 
