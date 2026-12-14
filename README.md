@@ -22,8 +22,8 @@
 
 ### ⚡ About Me
 
-- 🔬 **Data Science & ML**: I engineer predictive machine learning pipelines (Scikit-learn Gradient Boosting, NASA telemetry analysis), feature engineering, and statistical modeling.
-- 🤖 **Applied AI**: I build autonomous agentic workflows (**LangGraph**), custom vector search databases (**HNSW / KD-Tree**), and local RAG systems (**Ollama**).
+- 🔬 **Data Science & ML**: I engineer predictive machine learning pipelines (**LightGBM**, **XGBoost**, **Scikit-learn**, **Optuna**, **SHAP**), feature engineering, and statistical modeling.
+- 🤖 **Applied AI**: I build timestamped **RAG** engines (**Qdrant**, **Sentence-Transformers**, **Gemini**/**Groq**), autonomous **LangGraph** agents, and custom C++ vector search databases (**HNSW / KD-Tree**).
 - ⚙️ **Software & Systems**: I architect low-latency engines in **C++17** (Deep Packet Inspection, TCP flow reassembly) and scalable **Python / TypeScript** backends.
 - 💼 **Experience**: Completed 200+ hours of rigorous machine learning & Python training as a Data Science Intern at **IIT Kanpur (E&ICT Academy)**.
 - 🌐 **Live Website**: [**aryan11singh.github.io**](https://aryan11singh.github.io)
@@ -34,21 +34,27 @@
 
 | Category | Technologies & Tools |
 |:---|:---|
-| **Data Science & ML** | Python (Pandas, NumPy), Scikit-learn, Gradient Boosting, Space Weather Telemetry, Feature Engineering, EDA, Matplotlib |
-| **Applied AI & Search** | Vector Databases (HNSW, KD-Tree), Local RAG, Ollama (Llama 3.2), LangGraph Agents, Embeddings (768D), 2D PCA |
+| **Data Science & ML** | Python (Pandas, NumPy), Scikit-learn, LightGBM, XGBoost, Optuna, SHAP, Isotonic Calibration, Feature Engineering, EDA, Matplotlib |
+| **Applied AI & Search** | Qdrant, Vector Databases (HNSW, KD-Tree), Sentence-Transformers, faster-whisper, Local RAG (Ollama), LangGraph, Google Gemini API, Groq, 2D PCA |
 | **Software & Systems** | C / C++ (C++17), Deep Packet Inspection (DPI), PCAP Streams, TCP/IP Flow Reassembly, TLS SNI, Multithreading |
 | **Frameworks & Databases** | Fastify 5, React, FastAPI, PostgreSQL 16, Redis 7, SQLite, Prisma ORM, Streamlit |
-| **DevOps & Infrastructure** | Docker, Git/GitHub, Linux, CMake, uv, BullMQ, REST APIs, GitHub Pages |
+| **DevOps & Infrastructure** | Docker, Git/GitHub, GitHub Actions (CI/CD), Linux, CMake, uv, pytest, ruff, BullMQ, REST APIs, GitHub Pages |
 
 ---
 
 ### 🚀 Featured Engineering Projects
 
-#### [Solar Wind Forecaster](https://github.com/aryan11singh/Solar-Wind-Forecaster)
-**Engineered an enterprise-grade ML pipeline** forecasting geomagnetic storms (SYM-H index) from NASA solar wind telemetry. Implemented Scikit-learn Gradient Boosting models for real-time space weather prediction, paired with an interactive Streamlit visualization interface. [**Live Demo**](https://solar-wind-forecaster.streamlit.app/)
+#### [YouTube Scrapper](https://github.com/aryan11singh/Youtube-Scrapper)
+**Engineered a timestamp-level RAG and Q&A platform** indexing 126 lecture transcripts (2,933 overlapping chunks) in **Qdrant** with title-boost re-ranking, achieving 11/12 top-1 and 12/12 top-5 eval hit rates. Implemented grounded Q&A across **Gemini** and **Groq** with inline `[n]` timestamp citations, Hinglish query support, distance-threshold refusal gating, and on-demand public video/playlist imports via **FastAPI**, **yt-dlp**, **faster-whisper**, and **Docker**.
 
 #### [Agentic Fraud Sentinel](https://github.com/aryan11singh/Agentic-Fraud-Sentinel)
-**Developed an AI-powered fraud detection system** leveraging an agentic AI architecture for intelligent, multi-step transaction analysis. Designed autonomous agent workflows to detect, classify, and flag suspicious financial transactions in real-time, deployed as an interactive Streamlit dashboard. [**Live Demo**](https://agentic-fraud-sentinels.streamlit.app/)
+**Developed a production fraud detection system** processing 590k **IEEE-CIS** transactions through time-based splitting, 214 missingness flags, **SMOTE** balancing, and an **Optuna**-tuned **XGBoost** classifier (0.9070 AUC-ROC, 0.5758 AUC-PR). Orchestrated an auditable 5-node **LangGraph** decision workflow with **SHAP** TreeExplainer per-record attribution, served via **FastAPI** and an interactive **Streamlit** dashboard. [**Live Demo**](https://agentic-fraud-sentinels.streamlit.app/)
+
+#### [Solar Wind Forecaster](https://github.com/aryan11singh/Solar-Wind-Forecaster)
+**Engineered an ML pipeline** forecasting geomagnetic storms (SYM-H index) and solar flares at a 15-minute horizon from **NASA OMNIWeb** solar wind telemetry and **NOAA** flare reports. Implemented rolling temporal feature engineering, Parquet sharded training with **LightGBM** + **Isotonic Regression** calibration, and an interactive **Streamlit** visualization interface. [**Live Demo**](https://solar-wind-forecaster.streamlit.app/)
+
+#### [JobSearch](https://github.com/aryan11singh/JobSearch)
+**Engineered an automated ATS job-search pipeline** ingesting open roles from **Greenhouse**, **Lever**, and **Ashby** APIs with HTML normalization, deduplication, and CSV funnel tracking. Built a deterministic regex prefilter dropping ~95% of out-of-scope postings before invoking a two-stage **Gemini**/OpenAI/Ollama screening and tailored drafting pipeline, automated via **GitHub Actions** cron and **pytest**.
 
 #### [Your-Own-AI](https://github.com/aryan11singh/Your-Own-AI)
 **Engineered a custom C++ vector database** implementing **HNSW** multilayer graph indexing for $O(\log N)$ approximate nearest neighbor search alongside KD-Tree and brute-force benchmarks. Built a local RAG pipeline integrating **Ollama** (`nomic-embed-text`, 768D) with Llama 3.2, featuring live **2D PCA** dimensional projection and an embedded multithreaded REST API.
