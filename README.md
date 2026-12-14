@@ -45,7 +45,7 @@
 ### 🚀 Featured Engineering Projects
 
 #### [YouTube Scrapper](https://github.com/aryan11singh/Youtube-Scrapper)
-**Engineered a timestamp-level RAG and Q&A platform** indexing 126 lecture transcripts (2,933 overlapping chunks) in **Qdrant** with title-boost re-ranking, achieving 11/12 top-1 and 12/12 top-5 eval hit rates. Implemented grounded Q&A across **Gemini** and **Groq** with inline `[n]` timestamp citations, Hinglish query support, distance-threshold refusal gating, and on-demand public video/playlist imports via **FastAPI**, **yt-dlp**, **faster-whisper**, and **Docker**.
+**Engineered a timestamp-level RAG and Q&A platform** indexing 126 lecture transcripts (2,933 overlapping chunks) in **Qdrant** with title-boost re-ranking, achieving 11/12 top-1 and 12/12 top-5 eval hit rates. Implemented grounded Q&A across **Gemini** and **Groq** with inline `[n]` timestamp citations, Hinglish query support, distance-threshold refusal gating, and on-demand public video/playlist imports via **FastAPI**, **yt-dlp**, **faster-whisper**, and **Docker**. [**Live Demo**](https://youtube-scrapper-ica6.onrender.com)
 
 #### [Agentic Fraud Sentinel](https://github.com/aryan11singh/Agentic-Fraud-Sentinel)
 **Developed a production fraud detection system** processing 590k **IEEE-CIS** transactions through time-based splitting, 214 missingness flags, **SMOTE** balancing, and an **Optuna**-tuned **XGBoost** classifier (0.9070 AUC-ROC, 0.5758 AUC-PR). Orchestrated an auditable 5-node **LangGraph** decision workflow with **SHAP** TreeExplainer per-record attribution, served via **FastAPI** and an interactive **Streamlit** dashboard. [**Live Demo**](https://agentic-fraud-sentinels.streamlit.app/)
