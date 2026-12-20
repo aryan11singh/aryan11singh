@@ -1,9 +1,8 @@
-<!-- markdownlint-disable -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:09090B,100:27272A&height=140&text=Aryan%20Singh&fontSize=38&fontColor=FFFFFF&fontAlignY=38&fontFamily=Inter&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:0E7490&height=160&text=Aryan%20Singh&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Science%20%7C%20Applied%20AI%20%7C%20Software%20Engineering&descSize=17&descAlignY=62" width="100%" alt="Aryan Singh — Data Science, Applied AI and Software Engineering"/>
 
-<h3 align="center">Data Science, Applied AI & Software Engineering <br/> Machine Learning Pipelines | C++ Engines | Python Backends | Intelligent Systems</h3>
+**B.Tech CSE (AI Specialization) · University of Lucknow · 2023–2027**
 
 <p align="center">
   <a href="https://aryan11singh.github.io"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=3B82F6" alt="Portfolio"/></a>
@@ -12,76 +11,55 @@
   <a href="mailto:111aryansingh2004@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=3B82F6" alt="Gmail"/></a>
 </p>
 
-<p align="center">
-  🎓 <strong>B.Tech CSE (AI Specialization)</strong> @ University of Lucknow (2023–2027) &nbsp;|&nbsp; 📍 Lucknow, India
-</p>
-
 </div>
 
----
+## About me
 
-### ⚡ About Me
+I'm Aryan Singh, a computer science student based in Lucknow, India. I build end-to-end machine learning and AI applications, from data preprocessing and model evaluation to APIs, user interfaces and deployment.
 
-- 🔬 **Data Science & ML**: I engineer predictive machine learning pipelines (**LightGBM**, **XGBoost**, **Scikit-learn**, **Optuna**, **SHAP**), feature engineering, and statistical modeling.
-- 🤖 **Applied AI**: I build timestamped **RAG** engines (**Qdrant**, **Sentence-Transformers**, **Gemini**/**Groq**), autonomous **LangGraph** agents, and custom C++ vector search databases (**HNSW / KD-Tree**).
-- ⚙️ **Software & Systems**: I architect low-latency engines in **C++17** (Deep Packet Inspection, TCP flow reassembly) and scalable **Python / TypeScript** backends.
-- 💼 **Experience**: Completed 200+ hours of rigorous machine learning & Python training as a Data Science Intern at **IIT Kanpur (E&ICT Academy)**.
-- 🌐 **Live Website**: [**aryan11singh.github.io**](https://aryan11singh.github.io)
+My interests span explainable machine learning, retrieval-augmented generation (RAG), agentic AI and systems programming. I completed data science and Python training through the **E&ICT Academy, IIT Kanpur**.
 
----
+## Featured projects
 
-### 🛠️ Technical Expertise
+| Project | What I built | Core stack |
+| :--- | :--- | :--- |
+| **[Agentic Fraud Sentinel](https://github.com/aryan11singh/Agentic-Fraud-Sentinel)** | Explainable fraud detection using the IEEE-CIS dataset, temporal validation, hyperparameter tuning and agent-based risk decisions. The documented tuned model achieved **0.9070 ROC-AUC** and **0.5758 PR-AUC**. [Demo](https://agentic-fraud-sentinels.streamlit.app/) | XGBoost, SHAP, Optuna, LangGraph, FastAPI |
+| **[YouTube Scrapper](https://github.com/aryan11singh/Youtube-Scrapper)** | Video and playlist Q&A with Gemini-generated timestamped transcripts and citations; an optional lecture collection uses vector retrieval. [Demo](https://youtube-scrapper-ica6.onrender.com) | Gemini, Qdrant, FastAPI, yt-dlp |
+| **[Synctax](https://github.com/aryan11singh/synctax)** | Real-time collaborative code editor with conflict-free editing, shared cursors, AI code review and sandboxed execution. [Demo](https://synctax.vercel.app) | TypeScript, React, Yjs, Fastify, PostgreSQL, Redis |
+| **[Solar Wind Forecaster](https://github.com/aryan11singh/Solar-Wind-Forecaster)** | A time-series ML pipeline for 15-minute geomagnetic storm and solar flare forecasting, using NASA and NOAA datasets. [Demo](https://solar-wind-forecaster.streamlit.app/) | LightGBM, Pandas, PyArrow, Streamlit |
+| **[Your Own AI](https://github.com/aryan11singh/Your-Own-AI)** | Custom C++ vector database with HNSW, KD-Tree and brute-force search, plus a local Ollama RAG pipeline and PCA visualization. | C++17, HNSW, Ollama, REST API |
+| **[DPI Engine](https://github.com/aryan11singh/DPI-Engine)** | Multithreaded packet analyzer for PCAP parsing, TCP/UDP flow reconstruction and TLS SNI / HTTP Host classification. | C++17, CMake, TCP/IP |
+| **[UPI-Mesh](https://github.com/aryan11singh/UPI-Mesh)** | Offline-first **payment simulation** with encrypted mesh messages, duplicate protection and idempotent ledger settlement. [Demo](https://upi-mesh-xftp.onrender.com) | Python, FastAPI, SQLite, RSA/AES-GCM |
 
-| Category | Technologies & Tools |
-|:---|:---|
-| **Data Science & ML** | Python (Pandas, NumPy), Scikit-learn, LightGBM, XGBoost, Optuna, SHAP, Isotonic Calibration, Feature Engineering, EDA, Matplotlib |
-| **Applied AI & Search** | Qdrant, Vector Databases (HNSW, KD-Tree), Sentence-Transformers, faster-whisper, Local RAG (Ollama), LangGraph, Google Gemini API, Groq, 2D PCA |
-| **Software & Systems** | C / C++ (C++17), Deep Packet Inspection (DPI), PCAP Streams, TCP/IP Flow Reassembly, TLS SNI, Multithreading |
-| **Frameworks & Databases** | Fastify 5, React, FastAPI, PostgreSQL 16, Redis 7, SQLite, Prisma ORM, Streamlit |
-| **DevOps & Infrastructure** | Docker, Git/GitHub, GitHub Actions (CI/CD), Linux, CMake, uv, pytest, ruff, BullMQ, REST APIs, GitHub Pages |
+### More projects
 
----
+- [**DishPatch**](https://github.com/aryan11singh/DishPatch) — Stateful AI restaurant ordering and kitchen workflow agent using LangGraph and Groq. [Demo](https://restaurants-agents.streamlit.app/)
+- [**Space Weather Sentinel**](https://github.com/aryan11singh/SPACE-WEATHER-SENTINEL) — Space weather dashboard with live data ingestion and short-horizon storm models.
+- [**Solar Weather Monitoring System**](https://github.com/aryan11singh/Solar-weather-monitoring-system) — Interactive solar and Earth weather dashboard with API integration. [Demo](https://solar-weather-monitoring.onrender.com)
+- [**JobSearch**](https://github.com/aryan11singh/JobSearch) — Automated job discovery, filtering, LLM-assisted screening and application tracking.
+- [**Quiz Management System**](https://github.com/aryan11singh/Quiz-Management-System) — Python assessment platform and data analytics dashboard developed during my IIT Kanpur training. [Demo](https://quizmanagementsystem.streamlit.app/)
 
-### 🚀 Featured Engineering Projects
+[Explore all repositories →](https://github.com/aryan11singh?tab=repositories)
 
-#### [YouTube Scrapper](https://github.com/aryan11singh/Youtube-Scrapper)
-**Engineered a timestamp-level RAG and Q&A platform** indexing 126 lecture transcripts (2,933 overlapping chunks) in **Qdrant** with title-boost re-ranking, achieving 11/12 top-1 and 12/12 top-5 eval hit rates. Implemented grounded Q&A across **Gemini** and **Groq** with inline `[n]` timestamp citations, Hinglish query support, distance-threshold refusal gating, and on-demand public video/playlist imports via **FastAPI**, **yt-dlp**, **faster-whisper**, and **Docker**. [**Live Demo**](https://youtube-scrapper-ica6.onrender.com)
+## Technical skills
 
-#### [Agentic Fraud Sentinel](https://github.com/aryan11singh/Agentic-Fraud-Sentinel)
-**Developed a production fraud detection system** processing 590k **IEEE-CIS** transactions through time-based splitting, 214 missingness flags, **SMOTE** balancing, and an **Optuna**-tuned **XGBoost** classifier (0.9070 AUC-ROC, 0.5758 AUC-PR). Orchestrated an auditable 5-node **LangGraph** decision workflow with **SHAP** TreeExplainer per-record attribution, served via **FastAPI** and an interactive **Streamlit** dashboard. [**Live Demo**](https://agentic-fraud-sentinels.streamlit.app/)
+| Area | Technologies |
+| :--- | :--- |
+| **Programming** | Python · C++ · TypeScript · JavaScript · SQL |
+| **Data science & ML** | Pandas · NumPy · Scikit-learn · LightGBM · XGBoost · Optuna · SHAP · Matplotlib · Seaborn |
+| **Applied AI** | LangGraph · RAG · Qdrant · Sentence-Transformers · Ollama · Gemini · Groq |
+| **Full-stack development** | FastAPI · Fastify · React · Streamlit · PostgreSQL · Redis · SQLite · Prisma |
+| **Systems & engineering** | CMake · Docker · Linux · TCP/IP · PCAP · Git · GitHub Actions · pytest · Ruff |
 
-#### [Solar Wind Forecaster](https://github.com/aryan11singh/Solar-Wind-Forecaster)
-**Engineered an ML pipeline** forecasting geomagnetic storms (SYM-H index) and solar flares at a 15-minute horizon from **NASA OMNIWeb** solar wind telemetry and **NOAA** flare reports. Implemented rolling temporal feature engineering, Parquet sharded training with **LightGBM** + **Isotonic Regression** calibration, and an interactive **Streamlit** visualization interface. [**Live Demo**](https://solar-wind-forecaster.streamlit.app/)
-
-#### [JobSearch](https://github.com/aryan11singh/JobSearch)
-**Engineered an automated ATS job-search pipeline** ingesting open roles from **Greenhouse**, **Lever**, and **Ashby** APIs with HTML normalization, deduplication, and CSV funnel tracking. Built a deterministic regex prefilter dropping ~95% of out-of-scope postings before invoking a two-stage **Gemini**/OpenAI/Ollama screening and tailored drafting pipeline, automated via **GitHub Actions** cron and **pytest**.
-
-#### [Your-Own-AI](https://github.com/aryan11singh/Your-Own-AI)
-**Engineered a custom C++ vector database** implementing **HNSW** multilayer graph indexing for $O(\log N)$ approximate nearest neighbor search alongside KD-Tree and brute-force benchmarks. Built a local RAG pipeline integrating **Ollama** (`nomic-embed-text`, 768D) with Llama 3.2, featuring live **2D PCA** dimensional projection and an embedded multithreaded REST API.
-
-#### [Synctax](https://github.com/aryan11singh/synctax)
-**Architected a browser-based real-time collaborative code editor** with **Yjs CRDTs**, **Monaco**, and **WebSockets**, achieving sub-100ms multi-user synchronization and offline-reconnect state merging. Built an isolated execution engine using disposable **gVisor (runsc)** sandboxes and **BullMQ**, enforcing cgroup v2 resource limits and seccomp profiles against exploits. Backed by **Fastify 5**, **Prisma 7**, **PostgreSQL 16**, and **Redis 7** with automated **Claude AI** code review and an online judge. [**Live Demo**](https://synctax.vercel.app)
-
-#### [DishPatch](https://github.com/aryan11singh/DishPatch)
-**Engineered a stateful multi-turn AI restaurant ordering & kitchen lifecycle agent** built with **LangGraph**, **Groq**, **FastAPI**, and **Streamlit**. Leveraged structured Pydantic outputs for dynamic intent parsing, real-time inventory validation, fault-tolerant kitchen failure simulation with human-in-the-loop fallback, and conversation state management via MemorySaver. [**Live Demo**](https://restaurants-agents.streamlit.app/)
-
-#### [DPI-Engine](https://github.com/aryan11singh/DPI-Engine)
-**Built a high-throughput C++17 Deep Packet Inspection engine** parsing raw PCAP streams and reconstructing TCP/UDP flows via 5-tuple tracking. Implemented Layer-7 protocol identification extracting **TLS Client Hello SNI** and HTTP Host headers for traffic classification, powered by multithreaded hash-based packet load balancing and an atomic fast-path cache.
-
-#### [UPI-Mesh](https://github.com/aryan11singh/UPI-Mesh)
-**Developed an offline-first Python payment backend** with SQLite and containerized deployment. Engineered a Zero-Trust authorization pipeline with server-side PIN hash validation and hybrid RSA-2048/AES-256-GCM encryption for payments settled over a simulated Bluetooth mesh. [**Live Demo**](https://upi-mesh-xftp.onrender.com)
-
----
-
-### 📊 GitHub Activity & Statistics
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats-fast.vercel.app/api?username=aryan11singh&show_icons=true&theme=transparent&hide_border=true&bg_color=050505&title_color=FFFFFF&icon_color=A1A1AA&text_color=A1A1AA&rank_icon=github" width="48%" alt="stats"/>
-<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aryan11singh&layout=compact&theme=transparent&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=A1A1AA" width="38%" alt="top langs"/>
-
-<br/>
-
-<img src="https://github-readme-stats-fast.vercel.app/api/streak?username=aryan11singh&theme=transparent&hide_border=true&bg_color=050505&title_color=FFFFFF&text_color=A1A1AA&icon_color=A1A1AA" width="60%" alt="streak"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=aryan11singh&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" width="49%" alt="GitHub contribution statistics for Aryan Singh"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aryan11singh&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" width="40%" alt="Most-used languages across public repositories"/>
 
 </div>
+
+## Connect
+
+[Portfolio](https://aryan11singh.github.io) · [LinkedIn](https://linkedin.com/in/aryan11singh) · [Codolio](https://codolio.com/profile/aryansingh1511) · [Email](mailto:111aryansingh2004@gmail.com)
